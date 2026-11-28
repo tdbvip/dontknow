@@ -3,6 +3,26 @@
 ###3BBGIGATV###
 
 
+#https://aya-streamer1.
+#https://aya-streamer2.
+#https://aya-streamer3.
+#https://cco-streamer1.
+#https://cco-streamer2.
+#https://cri-streamer1.
+#https://cri-streamer2.
+#https://cri-streamer3.
+#https://ubn-streamer1.
+#https://ubn-streamer2.
+#https://ubn-streamer3.
+#https://ubn-streamer4.
+#https://udn-streamer1.
+#https://udn-streamer2.
+#https://udn-streamer3.
+#https://cnt1-streamer1.
+#https://cnt1-streamer8.
+#https://cnt1-streamer9.
+
+
 #EXTINF:-1  group-title="3BB GIGATV" tvg-logo="https://raw.githubusercontent.com/jasminrabbit/logo/refs/heads/main/HBOFamily.png", HBO Family 
 #EXTVLCOPT:http-user-agent=ExoPlayer
 #KODIPROP:inputstream.adaptive.license_type=clearkey
